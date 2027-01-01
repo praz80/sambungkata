@@ -23,9 +23,9 @@ import { relevantTerms, applyGlossary } from './glossary';
  * about quality.
  */
 
-// Model id as used in Atlassian's official Forge LLMs examples. Confirm the
-// current ids on the "Forge LLMs models" docs page before switching tiers.
-const LLM_MODEL = 'claude-sonnet-4-5-20250929';
+// Listed as ACTIVE on the "Forge LLMs models" docs page (1 January 2027).
+// Confirm the current ids there before switching tiers.
+const LLM_MODEL = 'claude-sonnet-4-6';
 
 function llmText(response) {
   const content = response?.choices?.[0]?.message?.content;
