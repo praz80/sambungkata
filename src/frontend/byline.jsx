@@ -66,7 +66,7 @@ const App = () => {
       {result && (
         <Stack space="space.050">
           <Text>
-            <strong>{result.translated.title}</strong>
+            {result.translated.title}
           </Text>
           {result.translated.excerpt ? <Text>{result.translated.excerpt}</Text> : null}
           <Text>Engine: {result.engine}</Text>
