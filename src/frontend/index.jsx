@@ -83,7 +83,7 @@ const GlossaryEditor = ({ projectKey }) => {
       {rows.map((row) => (
         <Inline key={`${row.entryTerm}:${row.entryLang}`} space="space.100" alignBlock="center">
           <Text>
-            <strong>{row.entryTerm}</strong> → [{row.entryLang}] {row.value}
+            {row.entryTerm} → [{row.entryLang}] {row.value}
           </Text>
           <Button appearance="subtle" onClick={() => remove(row.entryTerm, row.entryLang)}>
             Remove
